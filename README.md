@@ -1,6 +1,6 @@
 # LUMINA-AI
 
-![LUMINA-AI: Smart Offline AI Learning Hub](assets/banner.png)
+![LUMINA-AI: Smart Offline AI Learning Hub](assets/banner.jpeg)
 
 **Smart offline AI learning hub: edge computing powered by solar energy for digital education in remote areas.**
 
