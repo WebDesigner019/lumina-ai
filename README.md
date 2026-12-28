@@ -93,7 +93,7 @@ To run the exported model on a Raspberry Pi, see [`docs/run_on_raspberry_pi.md`]
 
 ## Team
 
-Muhammad Mansur Adam (team lead), Ahmad Gilang Akhsan Al Fani, Muhammad Al-Rhosit, Siti Hasanah.
+Muhammad Mansur Adam (team lead), Muhammad Al-Rhosit, Siti Hasanah, Ahmad Gilang Akhsan Al Fani.
 Supervisor: Muhammad Imron Romadhon, M.Pd. Universitas Trunojoyo.
 
 ## Acknowledgements
