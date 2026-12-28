@@ -1,5 +1,7 @@
 # LUMINA-AI
 
+![LUMINA-AI: Smart Offline AI Learning Hub](assets/banner.png)
+
 **Smart offline AI learning hub: edge computing powered by solar energy for digital education in remote areas.**
 
 PKM-KC 2026 (Program Kreativitas Mahasiswa - Karsa Cipta) - Universitas Trunojoyo
@@ -101,6 +103,9 @@ Built on [Qwen2.5](https://huggingface.co/Qwen) (check the base model card for i
 Curriculum content is based on official Kurikulum Merdeka textbooks published by the Indonesian
 Ministry of Education; the textbooks themselves are not redistributed here.
 
-## License
+## License and copyright
 
-To be added (see the note in the project hand-off).
+- The code and documentation in this repository are released under the [MIT License](LICENSE).
+- The LUMINA-AI computer program is registered as a Hak Cipta (copyright) work.
+- The fine-tuned model follows the license of its base model, Qwen2.5-1.5B-Instruct. Check the base model card on Hugging Face.
+- The Kurikulum Merdeka textbooks belong to the Indonesian Ministry of Education and are not redistributed here.
